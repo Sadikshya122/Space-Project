@@ -1,0 +1,52 @@
+#quiz {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+
+#quiz .question {
+    background: rgba(255, 255, 255, 0.07);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#quiz .question h3 {
+    margin-bottom: 12px;
+}
+ 
+
+#quiz .question label {
+    display: block;
+    padding: 8px;
+    margin: 5px 0;
+    background: #1a1f4b;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#quiz .question label:hover {
+    background: #3a47d5;
+    transform: scale(1.02);
+}
+
+#quiz input {
+    margin-right: 10px;
+}
+
+
+button.btn {
+    display: block;
+    margin: 20px auto;
+}
+
+
+#result {
+    text-align: center;
+    font-size: 22px;
+    color: #b3b3ff;
+    margin-top: 20px;
+}

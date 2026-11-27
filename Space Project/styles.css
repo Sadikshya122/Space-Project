@@ -1,0 +1,54 @@
+/* General page styling */
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background: #0b0f2f;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.subtitle {
+    color: #b3b3ff;
+}
+
+
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+.btn {
+    text-decoration: none;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    background: #1a1f4b;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+
+.btn:hover {
+    background: #3a47d5;
+    transform: translateY(-3px);
+    box-shadow: 0 0 10px #3a47d5;
+}
+
+
+.home-content {
+    text-align: center;
+    padding: 40px 20px;
+}

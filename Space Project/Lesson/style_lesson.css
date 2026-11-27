@@ -1,0 +1,29 @@
+.lesson-section {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+
+.lesson-section h2 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.lesson-section p {
+    background: rgba(255, 255, 255, 0.07);
+    padding: 15px;
+    border-radius: 10px;
+    line-height: 1.6;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: 0.3s;
+}
+
+.lesson-section p:hover {
+    background: rgba(58, 71, 213, 0.2);
+    transform: scale(1.01);
+}
+
+body {
+    text-align: center;
+}

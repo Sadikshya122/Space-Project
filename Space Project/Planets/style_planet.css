@@ -1,0 +1,48 @@
+.planet_card_holder{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* height: 100vh; */
+    width: 100%;
+    gap: 30px;
+    flex-wrap: wrap;
+    overflow: hidden;
+    position: relative;
+
+}
+
+.planet_card{
+    /* background-color: brown; */
+    height: 699px;
+    width: 500px;
+    border-radius: 10px;
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.planet_card img{
+    height: 60%;
+    width: 90%;
+    object-fit: cover;
+    border-radius: 10px;
+    /* border-radius: 100%; */
+}
+
+.planet_card_holder .planet_card .planet-info{
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+/* .planet_card:hover{
+    z-index: 100;
+    position: absolute;
+    height: 999px;
+    width: 700px;
+} */

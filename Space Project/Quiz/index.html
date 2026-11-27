@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Page</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="style_quiz.css">
+</head>
+
+<body onload="loadQuiz()">
+    <header>
+    <h1>Quiz</h1>
+    </header>
+
+    <nav class="nav-buttons">
+        <a href="../index.html" class="btn">Home</a>
+         <a href="/Lesson/" class="btn">Lessons</a>
+        <a href="/Quiz/" class="btn">Quizes</a>
+        <a href="/Planets/" class="btn">Planets</a>
+        <a href="/Stars/" class="btn">Stars & Galaxies</a>
+        <a href="/SpaceExploration/" class="btn">Space Exploration</a>
+    </nav>
+
+    <div id="quiz"></div>
+    <button onclick="submitQuiz()" class="btn">Submit Quiz</button>
+    <h2 id="result"></h2>
+    <script src="script.js"></script>
+    
+</body>
+</html>
